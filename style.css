@@ -1,0 +1,73 @@
+/* Conecta Tech – estilos da página */
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #222;
+  background-color: #F8FAFC;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #1E3A8A;
+  color: white;
+  padding: 24px 20px;
+  text-align: center;
+}
+header h1 { margin: 0 0 4px; font-size: 2.2rem; }
+.slogan { margin: 0 0 16px; color: #BFDBFE; }
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 12px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+}
+nav a:hover { border-bottom-color: #F59E0B; }
+
+main { max-width: 960px; margin: 0 auto; padding: 8px 20px 32px; }
+section { margin-top: 32px; }
+
+h2 {
+  color: #1E3A8A;
+  border-left: 6px solid #F59E0B;
+  padding-left: 12px;
+}
+
+/* classe própria */
+.destaque {
+  background-color: #FEF3C7;
+  border-left: 4px solid #F59E0B;
+  padding: 12px 16px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.cards { display: flex; gap: 16px; flex-wrap: wrap; }
+.card {
+  flex: 1 1 200px;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+}
+.card h3 { margin-top: 0; color: #1E3A8A; }
+.card:hover {
+  border-color: #1E3A8A;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+ul { padding-left: 24px; }
+li { margin-bottom: 8px; }
+
+footer {
+  background-color: #1E3A8A;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  margin-top: 24px;
+}
+footer p { margin: 0; }
